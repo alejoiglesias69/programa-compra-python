@@ -40,3 +40,5 @@ for producto in productos:
 
 
 print("Total de compra:", total)
+
+# Proyecto de gestion de ventas
